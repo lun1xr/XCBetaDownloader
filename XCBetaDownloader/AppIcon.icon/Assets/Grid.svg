@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #5db3f9;
+        stroke-miterlimit: 10;
+        stroke-width: 1.5px;
+      }
+    </style>
+  </defs>
+  <g id="Grid">
+    <g id="SUBDIVISIONS">
+      <line class="cls-1" x1="512" y1="0" x2="512" y2="1024"/>
+      <line class="cls-1" x1="1024" y1="512" x2="0" y2="512"/>
+      <line class="cls-1" x1="512" y1="0" x2="512" y2="1024"/>
+      <line class="cls-1" x1="1024" y1="512" x2="0" y2="512"/>
+      <line class="cls-1" x1="1024" y1="768" x2="0" y2="768"/>
+      <line class="cls-1" x1="1024" y1="256" x2="0" y2="256"/>
+      <line class="cls-1" x1="256" y1="1024" x2="256" y2="0"/>
+      <line class="cls-1" x1="768" y1="1024" x2="768" y2="0"/>
+    </g>
+  </g>
+</svg>
